@@ -16,24 +16,37 @@ O app tem uma tela principal e é organizado em camadas de componentes:
 
 ## Diagrama
 
-```mermaid
-flowchart LR
-    U[Usuário] --> H[HomeScreen]
-    H --> C[Componentes<br/>TaskForm, TaskItem, base]
-    C --> D[Design system<br/>tokens]
-    H --> T[useTasks<br/>regras das tarefas]
-    T --> S[(AsyncStorage<br/>no aparelho)]
-```
+![Diagrama de arquitetura do react-native-tasks](docs/arquitetura.svg)
 
 ## Linguagens e tecnologias
 
-| Tipo | Item |
-| --- | --- |
-| Linguagem | TypeScript |
-| Framework | React Native 0.81 com React 19 |
-| Plataforma | Expo SDK 54 |
-| Armazenamento local | AsyncStorage |
-| Interface | Componentes próprios, sem biblioteca externa de UI |
+<table>
+  <tr>
+    <td align="center"><b>Linguagens</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=white" alt="React Native">
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Armazenamento</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/AsyncStorage-20232A?style=flat" alt="AsyncStorage">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Interface</b></td>
+    <td>
+      Componentes próprios, sem biblioteca externa de UI
+    </td>
+  </tr>
+</table>
 
 ## Como executar
 
